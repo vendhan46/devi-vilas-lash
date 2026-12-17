@@ -3,5 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  server: { port: 5194, strictPort: true },
+  /* Relative paths so the built site works on GitHub Pages under any repository name (or a custom domain). */
+  base: './',
+  server: { port: 5193, strictPort: true },
 })
